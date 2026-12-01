@@ -169,7 +169,8 @@ The first test prints `RTL_TOP_PASS P=4 N=17`. The second prints `FPGA_WRAPPER_P
 
 ## Authors
 
-**Swetha Gendlur Nagarajan** and **Sivanesh Murthi**
+**Swetha Gendlur Nagarajan** and **Sivanesh Murthi**\
+
 EEL 5764 Computer Architecture, University of Florida, Fall 2026
 
 ## License
