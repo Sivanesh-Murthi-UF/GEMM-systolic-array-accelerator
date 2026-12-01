@@ -1,0 +1,37 @@
+{
+  "src/mem/port.hh": {
+    "sha256": "59792896d02dbb9e09454b31a3e17dbdf5b14ba55db85b19c8c6e42c53d1a42f",
+    "required_tokens": [
+      "class RequestPort",
+      "class ResponsePort"
+    ]
+  },
+  "src/dev/io_device.hh": {
+    "sha256": "a8ac176b37573132012bde3c7d58068aba09c4261271b6e84dc20415a109b652",
+    "required_tokens": [
+      "class BasicPioDevice",
+      "Tick read",
+      "Tick write"
+    ]
+  },
+  "src/sim/se_workload.hh": {
+    "sha256": "8be035ea95ceb8070df6d070d844d1da5b6b019e65572ede9170bac710795795",
+    "required_tokens": [
+      "allocPhysPages"
+    ]
+  },
+  "src/sim/Process.py": {
+    "sha256": "a20eb6389403d306cc5bf131171587ff8a8e58e8ee35ec97454b01a8956a8751",
+    "required_tokens": [
+      "def map"
+    ]
+  },
+  "src/base/statistics.hh": {
+    "sha256": "e136350b518436344840ff780d72261509528a6ef0e56ac128e4c0835a0b271f",
+    "required_tokens": [
+      "namespace statistics"
+    ]
+  },
+  "git_commit": "f5c5a6e390f55dd5984977815bf9d0bd05da6945",
+  "tree": "/mnt/gem5disk/gem5-files/gem5"
+}

@@ -1,0 +1,1 @@
+{"n": 5, "array": 4, "memory": "nominal", "mode": "accel", "dma_bytes": 4, "cpu_hz": 1000000000.0, "accel_hz": 1000000000.0, "verified_exit": true, "stats_block": 0, "roi_start_tick": 100, "roi_end_tick": 1000101}

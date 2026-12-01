@@ -1,0 +1,3 @@
+TIMING {"mode": "accel", "verification_cycles": 77, "setup_cycles": 10, "wait_cycles": 500, "completion_cycles": 2, "poll_reads": 12, "cache_maintenance_cycles": 0, "compute_cycles": 32, "memory_cycles": 200, "accel_cycles": 232, "read_bytes": 400, "write_bytes": 100, "retries": 1, "macs": 125}
+VERIFY PASS N=5 checksum=0
+RUN_PASS accel

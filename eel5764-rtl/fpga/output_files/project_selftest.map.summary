@@ -1,0 +1,16 @@
+Analysis & Synthesis Status : Successful - Mon Nov 16 12:15:09 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : project_selftest
+Top-level Entity Name : eel_board_top
+Family : MAX 10
+Total logic elements : 12,098
+    Total combinational functions : 9,518
+    Dedicated logic registers : 4,764
+Total registers : 4764
+Total pins : 5
+Total virtual pins : 0
+Total memory bits : 1,536
+Embedded Multiplier 9-bit elements : 135
+Total PLLs : 0
+UFM blocks : 0
+ADC blocks : 0

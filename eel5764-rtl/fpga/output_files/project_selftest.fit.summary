@@ -1,0 +1,18 @@
+Fitter Status : Successful - Mon Nov 16 12:16:38 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : project_selftest
+Top-level Entity Name : eel_board_top
+Family : MAX 10
+Device : 10M50SAE144C8G
+Timing Models : Final
+Total logic elements : 10,898 / 49,760 ( 22 % )
+    Total combinational functions : 9,519 / 49,760 ( 19 % )
+    Dedicated logic registers : 4,572 / 49,760 ( 9 % )
+Total registers : 4572
+Total pins : 5 / 101 ( 5 % )
+Total virtual pins : 0
+Total memory bits : 1,536 / 1,677,312 ( < 1 % )
+Embedded Multiplier 9-bit elements : 135 / 288 ( 47 % )
+Total PLLs : 0 / 1 ( 0 % )
+UFM blocks : 0 / 1 ( 0 % )
+ADC blocks : 0 / 1 ( 0 % )

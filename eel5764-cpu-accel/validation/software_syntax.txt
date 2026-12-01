@@ -1,0 +1,3 @@
+software/accel_gemm.cpp host-mode syntax PASS
+software/accel_tests.cpp host-mode syntax PASS
+RISC-V assembly and m5ops linkage not exercised.

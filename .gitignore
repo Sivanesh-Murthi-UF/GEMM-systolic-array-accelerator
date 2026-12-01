@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Compiled programs and build folders
+build/
+*.o
+*.out
+
+# gem5 runs you make yourself (the published sweep is runs/full_check)
+eel5764-cpu-accel/runs/*
+!eel5764-cpu-accel/runs/full_check/
+
+# Questa / ModelSim
+work/
+transcript
+*.wlf
+*.vcd
+*.mpf
+*.cr.mti
+
+# Icarus Verilog outputs
+tb_accel
+tb_self
+*.vvp
+
+# Quartus build databases and temporary files
+db/
+incremental_db/
+simulation/
+*.qws
+*.bak
+*.jdi
+*.jditmp
+*.done
+*.smsg
+
+# Large media (attach to a GitHub release instead)
+*.mp4
+*.mov
+
+# Private notes
+Deliverables/Project_Info.md
+Deliverables/*Record_Notes*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-11",
+  "compiler": "Zig 0.13.0 C++17 x86_64-windows-gnu",
+  "kernel_gemm_cases_passed": 42,
+  "overflow_test_passed": true,
+  "cpu_host_dimensions_passed": [
+    64,
+    128,
+    256
+  ],
+  "python_tests_passed": 11,
+  "gem5_build_and_runs": "not executed; target VM unavailable",
+  "source_sha256": {
+    "gem5/accel.cc": "976bacac9b736e1fb6e2eb225c112ed2c2352cf7d3cd0e83dc120c2249a19698",
+    "gem5/accel.hh": "07cb2d4a42afb7dd51676c6d07e16d81612eaf9d670fc3eb8af7e10e31bcd142",
+    "gem5/EelSystolic.py": "edcf149c71bec0504b32437d2a08a2fcd76a111287aedf0ad639ccfd9db01ebb",
+    "gem5/kernel.hh": "ccb5c28dd6a30be57cad44ff9a3d63e73d3659ce6e5940dcc1c993d042096a9e",
+    "gem5/retry_gate.cc": "4e7651acbbe6d361e9eaf4d22f3fffdd6eae6ce0d0fd50a53b3f8f22c73ee3a1",
+    "gem5/retry_gate.hh": "281c0884ca8e56d1ab956b26993d93b24313dc958a8f73b3eef2ad0a364be758",
+    "gem5/SConscript": "220dbbbbc7e019466e5739529a030193a493ad34883ce86af9b88c27e0f6898a",
+    "software/accel_gemm.cpp": "19ad026290981fbe3c916101e60036e1e297f3a715513e2ec18165fde23e8ae4",
+    "software/accel_tests.cpp": "c42519315fcddcae9695c5af21e74c7f13e9189f3f0e72bf5e3294a4b790e5d8",
+    "software/common.hh": "d6bc5a0305eb1e294c49d45c653d351792c295ae30d92449c127c8ee65807f34",
+    "software/cpu_gemm.cpp": "a08fac967e56bd57071b4fc95bb12e39298ab664f140b2679e942776295097f0",
+    "configs/run_cpu_accel.py": "7edb3a5e85e12c5e3c847239546d62d891a2a74b2b535e4361331422af9f9ece",
+    "scripts/install.py": "f4c461773c2e2864ab8ce62b596aeb5bb292af9e696c8d8fee3aa0ea3483f30f",
+    "scripts/metrics.py": "8b56febe5264acf75b61f1ae35ef91233d83cca953f77f9c6c772ac4f5badeb4",
+    "scripts/package.py": "317932a987507ba877ac0162b7ef3add48550ce63485a7895a809c13bdd3cb86",
+    "scripts/plot_results.py": "ebd68b104f3d41385d64144207dadcb774971e71928b60cd86a591a09a26df91",
+    "scripts/sweep_cpu_accel.py": "e4fcd8e12cca07822b50d0fc485aebe8a13cf83ca577af1d0aadf93c31643797",
+    "scripts/test_gem5.py": "7a04307352b3787dc986155f289e1e7e889884a23152deba6a7ce9f40130da01",
+    "tests/kernel_test.cpp": "79b72c0b5930fdf8fb72035dd7f543678d6bfa0741ebe4c76c99464043edf259",
+    "tests/test_metrics.py": "c1f9f3a08ee49e75a5c18a8b9142fac085da7ae45ac7854d230e1a3af26cfc6a"
+  }
+}

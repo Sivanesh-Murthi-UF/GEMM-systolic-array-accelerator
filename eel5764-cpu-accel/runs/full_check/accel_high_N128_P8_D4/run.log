@@ -1,0 +1,24 @@
+Global frequency set at 1000000000000 ticks per second
+warn: No dot file generated. Please install pydot to generate the dot file and pdf.
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (512 Mbytes)
+src/arch/riscv/isa.cc:321: info: RVV enabled, VLEN = 256 bits, ELEN = 64 bits
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+system.remote_gdb: Listening for connections on port 7000
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.1.0.1
+gem5 compiled Nov 12 2026 11:33:24
+gem5 started Nov 13 2026 10:54:59
+gem5 executing on Ubuntu22, pid 65244
+command line: /mnt/gem5disk/gem5-files/gem5/build/RISCV/gem5.opt --outdir=/home/sivaneshmurthi/systolic_array_project/eel5764-cpu-accel/runs/full_check/accel_high_N128_P8_D4 /home/sivaneshmurthi/systolic_array_project/eel5764-cpu-accel/configs/run_cpu_accel.py --n 128 --array 8 --memory high --mode accel --dma-bytes 4
+
+src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+      Returning '/home/sivaneshmurthi/systolic_array_project/eel5764-cpu-accel/build/accel_gemm'
+src/sim/mem_state.cc:443: info: Increasing stack size by one page.
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+TIMING {"mode":"accel","setup_cycles":391,"wait_cycles":1993239,"completion_cycles":4,"poll_reads":26271,"cache_maintenance_cycles":0,"compute_cycles":36352,"memory_cycles":1956752,"accel_cycles":1993104,"read_bytes":2097152,"write_bytes":65536,"retries":0,"macs":2097152,"verification_cycles":94448081}
+VERIFY PASS N=128 checksum=-14
+RUN_PASS accel 128 8 high 4

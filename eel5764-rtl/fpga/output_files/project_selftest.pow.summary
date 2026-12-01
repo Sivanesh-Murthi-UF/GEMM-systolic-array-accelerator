@@ -1,0 +1,12 @@
+Power Analyzer Status : Successful - Mon Nov 16 12:16:58 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : project_selftest
+Top-level Entity Name : eel_board_top
+Family : MAX 10
+Device : 10M50SAE144C8G
+Power Models : Final
+Total Thermal Power Dissipation : 561.06 mW
+Core Dynamic Thermal Power Dissipation : 306.06 mW
+Core Static Thermal Power Dissipation : 245.97 mW
+I/O Thermal Power Dissipation : 9.04 mW
+Power Estimation Confidence : Low: user provided insufficient toggle rate data

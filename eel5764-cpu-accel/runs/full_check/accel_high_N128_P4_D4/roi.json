@@ -1,0 +1,20 @@
+{
+  "n": 128,
+  "array": 4,
+  "memory": "high",
+  "mode": "accel",
+  "dma_bytes": 4,
+  "cpu_hz": 1000000000.0,
+  "accel_hz": 1000000000.0,
+  "arena_pa": 450560,
+  "arena_va": 1073741824,
+  "coherence": "one-line DMA cache plus classic coherent L2XBar",
+  "dma_cache_bytes": 64,
+  "dma_cache_assoc": 1,
+  "dma_cache_latency_cycles": 1,
+  "retry_test": false,
+  "verified_exit": true,
+  "roi_start_tick": 3145991000,
+  "roi_end_tick": 8098211000,
+  "stats_block": 0
+}

@@ -1,0 +1,6 @@
+TIMING {"mode":"cpu","software_compute_cycles":0,"verification_cycles":0}
+VERIFY PASS N=64 checksum=5
+TIMING {"mode":"cpu","software_compute_cycles":0,"verification_cycles":0}
+VERIFY PASS N=128 checksum=-14
+TIMING {"mode":"cpu","software_compute_cycles":0,"verification_cycles":0}
+VERIFY PASS N=256 checksum=9

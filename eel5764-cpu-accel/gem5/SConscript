@@ -1,0 +1,4 @@
+Import('*')
+SimObject('EelSystolic.py', sim_objects=['EelSystolic', 'EelRetryGate'])
+Source('accel.cc')
+Source('retry_gate.cc')

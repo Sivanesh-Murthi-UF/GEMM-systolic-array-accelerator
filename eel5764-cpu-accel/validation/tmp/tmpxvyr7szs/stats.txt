@@ -1,0 +1,26 @@
+---------- Begin Simulation Statistics ----------
+simTicks 1000000
+simFreq 1000000000000.0
+system.cpu.numCycles 1000
+simInsts 500
+system.mem_ctrl.bytesReadSys 64
+system.mem_ctrl.bytesWrittenSys 0
+system.accel.jobs 1
+system.accel.errors 0
+system.accel.computeCycles 32
+system.accel.memoryStallCycles 200
+system.accel.totalCycles 232
+system.accel.readBytes 400
+system.accel.writeBytes 100
+system.accel.retries 1
+system.accel.macs 125
+system.icache.overallAccesses::total 20
+system.icache.overallMisses::total 2
+system.dcache.overallAccesses::total 20
+system.dcache.overallMisses::total 2
+system.l2.overallAccesses::total 20
+system.l2.overallMisses::total 2
+
+---------- Begin Simulation Statistics ----------
+system.cpu.numCycles 999999
+---------- End Simulation Statistics ----------
